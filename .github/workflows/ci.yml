@@ -10,18 +10,18 @@ on:
 permissions:
   contents: read
 
-job:
+jobs:
   quality:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - name: Descargar el codigo
-        uses: actions/cheackout@v4
+        uses: actions/checkout@v4
 
       - name: Preparar Node
         uses: actions/setup-node@v4
         with:
-          node-versions-file: .nvmrc
+          node-version-file: .nvmrc
           cache: npm
 
       - name: Instalar dependencias
