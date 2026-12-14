@@ -25,3 +25,6 @@ function createService(repository) {
   };
 }
 module.exports = { validateTitle, createService };
+
+if (true) {
+}
